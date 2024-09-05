@@ -1,18 +1,7 @@
-# A. Core Values
-Give core values of the company answering questions: How do you want to be thought of? What are the details of the core values of the company? (write in full paragraphs not bullets)
-# B. Motivation
-Give an understanding of the desired company culture by answering: What do you love? What do you fear? (write in full paragraphs not bullets)
-# C. Summary
-summary in 6 words or less the company's culture
+# A. Core Items
 
-### Example of Googles Cultural Summary:
+Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
 
-Openness
+# B. Board
 
-Innovation
-
-Excellence that comes with smartness
-
-Hands-on approach
-
-Small-company-family rapport
+List 3 real people (maybe tech leaders) that you want on your board, a brief bio, AND why you chose them for the board. (write in full paragraphs not bullets). ALL members should have some experience in the tech sector of your company (e.g. cybersecurity or say gaming). AT LEAST 2 must be experts/have significant experience in ethics DIRECTLY related to your company's tech sector.
