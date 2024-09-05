@@ -5,9 +5,13 @@
 # B. Long-Term Vision Statement
 
 write in full paragraphs not bullets a statement that addresses each of the questions below.
+
 Goals: what are the goals?
+
 Idea Origination: where did your idea come from ( a class, a job, a need)?
+
 Purpose/Values/Mission: what is the purpose, values, and mission?
+
 Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
 
 # C. Strategy with Ethical Impacts AND Ethical Safeguards
