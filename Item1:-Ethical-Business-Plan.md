@@ -6,7 +6,7 @@ The primary goals of the EcoBuddy are to provide users with a reliable tool for 
 
 Idea Origination: where did your idea come from ( a class, a job, a need)?
 
-Purpose/Values/Mission: to provide solution to simplfy 
+Purpose/Values/Mission: Our purpose is to provide solutions to simplify waste management, reduce the amount of waste sent to landfills, and promote recycling. We value environmental responsibility, community benefits, and technological innovation. Recycling can provide a healthier and more sustainable alternative to waste management facilities in underserved communities. Our mission is to help users make meaningful contributions to protect the environment by focusing on daily, practical actions. 
 
 Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
 
