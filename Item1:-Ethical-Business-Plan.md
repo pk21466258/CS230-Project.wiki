@@ -4,7 +4,7 @@
 
 write in full paragraphs not bullets a statement that addresses each of the questions below.
 
-Goals: what are the goals?
+The primary goals of the EcoBuddy are to provide users with a reliable tool for finding local recycling and composting facilities, to offer easy ways to track and minimize their waste.
 
 Idea Origination: where did your idea come from ( a class, a job, a need)?
 
