@@ -1,7 +1,5 @@
 # A. EcoBuddy
 
-(make it a name you would like --treat this like a real startup). Remember this must be a tech company.
-
 # B. Long-Term Vision Statement
 
 write in full paragraphs not bullets a statement that addresses each of the questions below.
