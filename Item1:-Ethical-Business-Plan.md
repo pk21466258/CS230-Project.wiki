@@ -6,7 +6,7 @@ The primary goals of the EcoBuddy are to provide users with a reliable tool for 
 
 Idea Origination: where did your idea come from ( a class, a job, a need)?
 
-Purpose/Values/Mission: what is the purpose, values, and mission?
+Purpose/Values/Mission: to provide solution to simplfy 
 
 Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
 
