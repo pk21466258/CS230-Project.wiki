@@ -1,4 +1,4 @@
-# A. Company Name of Fictitious Company
+# A. EcoBuddy
 
 (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
 
