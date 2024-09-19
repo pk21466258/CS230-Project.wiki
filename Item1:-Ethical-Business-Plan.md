@@ -2,9 +2,7 @@
 
 # B. Long-Term Vision Statement
 
-write in full paragraphs not bullets a statement that addresses each of the questions below.
-
-The primary goals of the EcoBuddy are to provide users with a reliable tool for finding local recycling and composting facilities, to offer easy ways to track and minimize their waste.
+The primary goals of the EcoBuddy are to provide users with a reliable tool for finding local recycling and composting facilities, to offer easy ways to track and minimize their waste, and to promote sustainable practices.
 
 Idea Origination: where did your idea come from ( a class, a job, a need)?
 
