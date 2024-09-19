@@ -8,7 +8,7 @@ Idea Origination: where did your idea come from ( a class, a job, a need)?
 
 Purpose/Values/Mission: Our purpose is to provide solutions to simplify waste management, reduce the amount of waste sent to landfills, and promote recycling. We value environmental responsibility, community benefits, and technological innovation. Recycling can provide a healthier and more sustainable alternative to waste management facilities in underserved communities. Our mission is to help users make meaningful contributions to protect the environment by focusing on daily, practical actions. 
 
-Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
+Key Questions: How can we motivate the user to adopt sustainable waste management habits? How can we partner with other organizations to create a positive impact? What can we add to our app to make it user friendly and a useful resource?
 
 # C. Strategy with Ethical Impacts AND Ethical Safeguards
 for the next 3 to 5 years you will create a list of OKRs w/ metrics AND also evaluate each in terms of potential ethical impacts/issues. You should have a minimum of 3 ORKs
