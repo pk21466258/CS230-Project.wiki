@@ -2,13 +2,13 @@
 
 # B. Long-Term Vision Statement
 
-The primary goals of the EcoBuddy are to provide users with a reliable tool for finding local recycling and composting facilities, to offer easy ways to track and minimize their waste, and to promote sustainable practices.
+The primary goals of the EcoBuddy are to provide users with a reliable tool for finding local recycling and composting facilities, to offer easy ways to track and minimize their waste through the use of innovative technology, and to promote sustainable practices.  
 
 Idea Origination: where did your idea come from ( a class, a job, a need)?
 
-Purpose/Values/Mission: Our purpose is to provide solutions to simplify waste management, reduce the amount of waste sent to landfills, and promote recycling. We value environmental responsibility, community benefits, and technological innovation. Recycling can provide a healthier and more sustainable alternative to waste management facilities in underserved communities. Our mission is to help users make meaningful contributions to protect the environment by focusing on daily, practical actions. 
+Purpose/Values/Mission: Our purpose is to to leverage AI technology to help provide solutions to simplify waste management, reduce the amount of waste sent to landfills, and promote recycling. We value environmental responsibility, community benefits, technological innovation and data privacy. Our mission is to enable people to take action towards a more sustainable future through the use of our AI-powered app.     
 
-Key Questions: How can we motivate the user to adopt sustainable waste management habits? How can we partner with other organizations to create a positive impact? What can we add to our app to make it user friendly and a useful resource?
+Key Questions: How can we motivate the user to adopt sustainable waste management habits? How can we partner with other organizations to create a positive impact? What ethical considerations should we address regarding data privacy and algorithmic bias? How can we ensure that our AI-powered image recognition technology is accurate and reliable?
 
 # C. Strategy with Ethical Impacts AND Ethical Safeguards
 for the next 3 to 5 years you will create a list of OKRs w/ metrics AND also evaluate each in terms of potential ethical impacts/issues. You should have a minimum of 3 ORKs
