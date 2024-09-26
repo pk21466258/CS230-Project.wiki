@@ -4,7 +4,7 @@
 
 The primary goals of the EcoBuddy are to provide users with a reliable tool for finding local recycling and composting facilities, to offer easy ways to track and minimize their waste through the use of innovative technology, and to promote sustainable practices.  
 
-Idea Origination: where did your idea come from ( a class, a job, a need)?
+Idea Origination: Our idea came from wanting to help incorporate technology with a serious global issue to help reverse or lessen the negative  impacts on the environment.
 
 Purpose/Values/Mission: Our purpose is to to leverage AI technology to help provide solutions to simplify waste management, reduce the amount of waste sent to landfills, and promote recycling. We value environmental responsibility, community benefits, technological innovation and data privacy. Our mission is to enable people to take action towards a more sustainable future through the use of our AI-powered app.     
 
