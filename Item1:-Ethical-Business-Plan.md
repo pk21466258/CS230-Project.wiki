@@ -10,6 +10,8 @@ Purpose/Values/Mission: Our purpose is to to leverage AI technology to help prov
 
 Key Questions: How can we motivate the user to adopt sustainable waste management habits? How can we partner with other organizations to create a positive impact? What ethical considerations should we address regarding data privacy and algorithmic bias? How can we ensure that our AI-powered image recognition technology is accurate and reliable?
 
+**FINISH YOUR INDIVIDUAL ASSIGNMENTS BY TUESDAY (10/8) AND PUT THE REQURED INFORMATION ON THIS PAGE BY WEDNESDAY (10/9)  OFFICE HOUR GROUP MEETING ON THURSDAY (10/10) AT 1:30**
+
 # C. Strategy with Ethical Impacts AND Ethical Safeguards
 for the next 3 to 5 years you will create a list of OKRs w/ metrics AND also evaluate each in terms of potential ethical impacts/issues. You should have a minimum of 3 ORKs
 1) Partner with at least 5 local governments or waste management agencies within the first year.
