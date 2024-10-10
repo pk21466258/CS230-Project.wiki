@@ -71,7 +71,7 @@ EX2:Another OKR could be to have 80% user acceptance based on the average score 
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
 
-**2) Achieve 5,000 sign-ups for the EcoBuddy app in the first quarter**
+**2) One potential ethical impact of achieving 5,000 sign-ups for the EcoBuddy app in the first quarter:faking sign-ups using bots to artificially inflate the number of registrations in order to meet the OKR.It can mislead stakeholders (e.g., investors, partners, and users) into believing that the app is more successful than it actually is.**
 
 **3) Improve the accuracy and effectiveness of EcoBuddy's AI-powered image recognition by 20% within the next quarter.**
 
