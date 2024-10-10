@@ -54,7 +54,7 @@ Your metrics must be explicit. For example, you can NOT say just "customer accep
 
 **2) Achieve 5,000 unique user registrations within the first quarter, with a 40% retention rate, tracked through app analytics.**
 
-To track the total number of user registrations. We can set up user registration tracking in the app through a tool like Google Analytics to log new sign-ups automatically and track how many registered users are still active after a defined period, such as one week or one month.
+To track the total number of user registrations and the users retention rates, we can set up user registration tracking in the app through a tool like Google Analytics to log new sign-ups automatically and track how many registered users are still active after a defined period, such as one week or one month.
 
 **3) Improve the accuracy and effectiveness of EcoBuddy's AI-powered image recognition by 20% within the next quarter.**
 
