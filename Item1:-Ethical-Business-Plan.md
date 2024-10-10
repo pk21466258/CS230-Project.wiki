@@ -92,11 +92,7 @@ EX2:In this example (user acceptance), again a larger number of customers and sp
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
 
-**2) To prevent the unethical use of bots to inflate sign-up numbers, EcoBuddy can implement the following safeguards:
-     1. CAPTCHA Systems: Implement CAPTCHA verification during the sign-up process to distinguish between human users and automated bots. CAPTCHA challenges are effective at preventing bots from registering fake accounts.
-     2. Behavioral Analysis: Use machine learning algorithms to monitor sign-up behaviors, such as unusual patterns like multiple registrations from the 
-                          same IP address or a high volume of sign-ups in a short time. Any suspicious activity can trigger an alert for further 
-                          investigation.**
+**2) To prevent the unethical use of bots to inflate sign-up numbers, EcoBuddy can implement the following safeguards.CAPTCHA Systems, Implement CAPTCHA verification during the sign-up process to distinguish between human users and automated bots. CAPTCHA challenges are effective at preventing bots from registering fake accounts.Then,Behavioral Analysis,Use machine learning algorithms to monitor sign-up behaviors, such as unusual patterns like multiple registrations from the same IP address or a high volume of sign-ups in a short time. Any suspicious activity can trigger an alert for further investigation.**
 
 **3) Improve the accuracy and effectiveness of EcoBuddy's AI-powered image recognition by 20% within the next quarter.**
 
