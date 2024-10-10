@@ -50,7 +50,7 @@ Your metrics must be explicit. For example, you can NOT say just "customer accep
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
 
-**2) Achieve 5,000 sign-ups for the EcoBuddy app in the first quarter**
+**2) Total number of unique users who register for the app within the first quarter.
 
 **3) Improve the accuracy and effectiveness of EcoBuddy's AI-powered image recognition by 20% within the next quarter.**
 
@@ -71,7 +71,7 @@ EX2:Another OKR could be to have 80% user acceptance based on the average score 
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
 
-**2) Achieve 5,000 sign-ups for the EcoBuddy app in the first quarter**(Total number of unique users who register for the app within the first quarter.)
+**2) Achieve 5,000 sign-ups for the EcoBuddy app in the first quarter**
 
 **3) Improve the accuracy and effectiveness of EcoBuddy's AI-powered image recognition by 20% within the next quarter.**
 
