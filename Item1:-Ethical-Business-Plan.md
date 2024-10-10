@@ -50,7 +50,7 @@ Your metrics must be explicit. For example, you can NOT say just "customer accep
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
 
-**2) Total number of 5000 unique users who register for the app within the first quarter with the user retention rate of 40%**
+**2) Achieve 5,000 unique user registrations within the first quarter, with a 40% retention rate, tracked through app analytics.**
 
 **3) Improve the accuracy and effectiveness of EcoBuddy's AI-powered image recognition by 20% within the next quarter.**
 
