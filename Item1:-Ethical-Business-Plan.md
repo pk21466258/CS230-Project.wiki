@@ -44,7 +44,7 @@ A key milestone for EcoBuddy's goal of reducing the average amount of waste gene
 
 
 **5) Ensure the highest level of data security and privacy for EcoBuddy users within the next quarter.**
-
+To achieve this goal, within the first month, we’ll do a complete check of our app and cloud systems to find and fix any security issues. Second, by the middle of the quarter, we’ll add strong encryption so that all user data, like photos and personal information, is protected when it's stored or shared. By the end of the quarter, we’ll create a privacy section in the app where users can manage their data, control what’s shared, and see how their information is being used. We’ll also release a report to show users how we’re protecting their privacy. These steps will help us build trust with our users and keep their data safe.
 
 ## C.2: Metrics
 
