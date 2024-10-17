@@ -67,6 +67,8 @@ To measure the success of EcoBuddy's goal of reducing the average amount of wast
 
 **5) Ensure the highest level of data security and privacy for EcoBuddy users within the next quarter.**
 
+First, a check of the system security shall be done within the first month. The success rate of which is realized when all identified weaknesses are fixed to 100%. Secondly, encryption will be measured by actually implementing encryption such that 100% of data transmissions are encrypted by the halfway point. In addition, user interaction with the privacy dashboard will be measured where 60% of active users will use the feature within two weeks from the start. User satisfaction about data control will be measured by a survey, which is expected to achieve an average score of 85% or higher after launching. The last measurable outcome is the number of security incidents; this is seen through success when no breaches are reported within a quarter. These shall in turn ensure that the intended security and privacy initiatives are effective.
+
 
 ## C.3: Ethical Impact(s)/Issue(s)
 
