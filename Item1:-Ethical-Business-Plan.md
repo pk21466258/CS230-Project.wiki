@@ -12,7 +12,6 @@ Key Questions: How can we motivate the user to adopt sustainable waste managemen
 
 
 # C. Strategy with Ethical Impacts AND Ethical Safeguards
-for the next 3 to 5 years you will create a list of OKRs w/ metrics AND also evaluate each in terms of potential ethical impacts/issues. You should have a minimum of 3 ORKs
 1) Partner with at least 5 local governments or waste management agencies within the first year.
 2) Achieve 5,000 sign-ups for the EcoBuddy app in the first quarter
 3) Improve the accuracy and effectiveness of EcoBuddy's AI-powered image recognition to 90% within the next quarter.
@@ -22,8 +21,7 @@ for the next 3 to 5 years you will create a list of OKRs w/ metrics AND also eva
 
 
 
-## C.1 : OKRs
-key milestones/checkpoints described by OKRs ([read here about OKRS w/ Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html)) as it relates to the tech product/service your company will offer. 
+## C.1 : OKRs 
 
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
@@ -44,10 +42,6 @@ A key milestone for EcoBuddy's goal of reducing the average amount of waste gene
 To achieve this goal, within the first month, we’ll do a complete check of our app and cloud systems to find and fix any security issues. Second, by the middle of the quarter, we’ll add strong encryption so that all user data, like photos and personal information, is protected when it's stored or shared. By the end of the quarter, we’ll create a privacy section in the app where users can manage their data, control what’s shared, and see how their information is being used. We’ll also release a report to show users how we’re protecting their privacy. These steps will help us build trust with our users and keep their data safe.
 
 ## C.2: Metrics
-
-how to measure success metrics/measurables on EACH of your OKRs for your company.[ Read here about OKRs and Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html) -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs. It is important to have metrics for each OKR as this helps to functionalize and define what you mean by your OKR and can also help you develop your ideas for C.3 and C.4 below. 
-
-Your metrics must be explicit. For example, you can NOT say just "customer acceptance". What does this mean? How will you measure this? A better metric would be "customer acceptance measured as the average score from a customer satisfaction survey (range 0% to 100%).
 
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
@@ -100,11 +94,6 @@ Many ethical issues can arise when it comes to data security. If our security me
  
 ## C.4: Ethical Safeguards
 
-For each OKR and its Ethical Impact(s)/Issue(s) you are to develop safeguards on how to avoid or reduce the ethical impacts. 
-
-EX1: Following the example given in D.3 one way to safeguard against inadequate data collection would be to require a minimum number of data samples from every demographic (in this case age, you could set up age brackets of every 10 years and require a minimum of 1000 samples for each age bracket). 
-
-EX2:In this example (user acceptance), again a larger number of customers and specifying a distribution of customers based on technical savvy (and other demographics) could be performed to alleviate reporting skewed metrics(you should go into detail about how this distribution is formed).
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
 
