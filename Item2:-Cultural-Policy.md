@@ -16,9 +16,8 @@ What we fear is losing our focus on what matters most—helping the environment.
 # C. Summary
 summary in 6 words or less the company's culture
 
-Eco-conscious  
-Innovation  
-Transparency  
-Collaboration  
-User-centered  
-Trust
+1) Eco-conscious  
+2) Innovation  
+3) Transparency  
+4) User-centered  
+5) Trust
