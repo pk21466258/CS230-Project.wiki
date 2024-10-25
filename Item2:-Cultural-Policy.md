@@ -15,14 +15,10 @@ What we fear is losing our focus on what matters most—helping the environment.
 
 # C. Summary
 summary in 6 words or less the company's culture
-### Example of Googles Cultural Summary:
 
-Openness
-
-Innovation
-
-Excellence that comes with smartness
-
-Hands-on approach
-
-Small-company-family rapport
+Eco-conscious  
+Innovation  
+Transparency  
+Collaboration  
+User-centered  
+Trust
