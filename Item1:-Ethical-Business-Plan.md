@@ -80,6 +80,11 @@ One significant concern is the risk of algorithmic bias, where the AI may miside
 
 Some ethical concerns that could arise are users from underrepresented communities may be negatively impacted by biased data, which could jeopardize AI suggestions. Furthermore, the app's engagement strategies, like constant reminders could make users tired and keep out lower-class users who can't afford to adopt some waste reduction techniques. It might also be tough to reach an 80% satisfaction rating if the feedback is biased toward tech-savvy customers and leaves out individuals who are having problems. Lastly, if partnerships are motivated by financial rewards, there is a chance that users will be misled about how environmentally friendly their decisions are. This is known as "greenwashing."
 
+| Stakeholders      | Financial risk| Privacy Risk | Conflicting interest risk |
+| ------------------| ------------- | ------------ | ------------------------- |
+| Customers         | low           |              |                           |
+| Development Team  | none          |              |                           |
+
 **5) Ensure the highest level of data security and privacy for EcoBuddy users within the next quarter.**
 
 Many ethical issues can arise when it comes to data security. If our security measures fail, users' personal data could be leaked, which would break their trust in our app. Another issue is making sure users know how their data is being used. If they aren’t informed what their data will be used for, they could be unknowingly sharing more information than they intended. There's also the concern if we gather more information than necessary, even if it’s secure, it puts users at unnecessary risk. Lastly, we need to make sure our security measures are applied equally to all users, without any bias, so everyone’s data is protected fairly.
