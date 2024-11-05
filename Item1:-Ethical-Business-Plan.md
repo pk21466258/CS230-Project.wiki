@@ -93,6 +93,16 @@ Some ethical concerns that could arise are users from underrepresented communiti
 
 Many ethical issues can arise when it comes to data security. If our security measures fail, users' personal data could be leaked, which would break their trust in our app. Another issue is making sure users know how their data is being used. If they aren’t informed what their data will be used for, they could be unknowingly sharing more information than they intended. There's also the concern if we gather more information than necessary, even if it’s secure, it puts users at unnecessary risk. Lastly, we need to make sure our security measures are applied equally to all users, without any bias, so everyone’s data is protected fairly.
 
+| Stakeholders      | Financial risk| Privacy Risk | Conflicting interest risk | Violation Of Rights |
+| ------------------| ------------- | ------------ | ------------------------- | ------------------- |
+| Customers         | low           | high         | low                       | high                |
+| Development Team  | none          | mid          | low                       | low                 |
+| Marketing Team    | low           | mid          | mid                       | low                 |
+| Waste Management  | none          | low          | low                       | low                 |
+| AI Developers     | low           | mid          | low                       | low                 |
+| Environmental     | low           | none         | low                       | low
+|  Organizations    |               |              |                           | 
+
  
 ## C.4: Ethical Safeguards
 
