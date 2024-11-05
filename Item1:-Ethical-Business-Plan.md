@@ -82,8 +82,12 @@ Some ethical concerns that could arise are users from underrepresented communiti
 
 | Stakeholders      | Financial risk| Privacy Risk | Conflicting interest risk |
 | ------------------| ------------- | ------------ | ------------------------- |
-| Customers         | low           |              |                           |
-| Development Team  | none          |              |                           |
+| Customers         | low           | high         | mid                       |
+| Development Team  | none          | low          | low                       |
+| Marketing Team    | mid           | low          | high                      |
+| Waste Management  | low           | low          | mid                       |
+| AI Developers     | low           | low          | low                       |
+| Local Governments | low           | none         | low                       |
 
 **5) Ensure the highest level of data security and privacy for EcoBuddy users within the next quarter.**
 
