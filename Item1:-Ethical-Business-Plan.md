@@ -100,8 +100,8 @@ Many ethical issues can arise when it comes to data security. If our security me
 | Marketing Team    | low           | mid          | mid                       | low                 |
 | Waste Management  | none          | low          | low                       | low                 |
 | AI Developers     | low           | mid          | low                       | low                 |
-| Environmental     | low           | none         | low                       | low
-|  Organizations    |               |              |                           | 
+| Environmental Organizations    | low           | none         | low                       | low
+
 
  
 ## C.4: Ethical Safeguards
