@@ -1,10 +1,14 @@
 # A. Core Values
 
-EcoBuddy's core values focus on sustainability, transparency, innovation, and empowering users. We want to be known as a company that truly cares about the environment and helps people make smart decisions about waste. Our goal is to create a community where everyone plays a part in reducing waste and helping the planet. 
+EcoBuddy’s core values focus on sustainability, transparency, innovation, and empowerment, defining not only what we do but also how we aim to be perceived as a company. We want to be known as a company that genuinely cares about the environment, empowering individuals to make informed decisions about waste management and play an active role in environmental stewardship. Our mission is to create a supportive community where everyone has a part in reducing waste and safeguarding the planet for future generations.
 
-Sustainability is at the heart of everything we do, making sure our work always aims to reduce environmental impact. Transparency is also important to us—we want to be clear with our users about how their data is used and what impact their actions have on the environment. 
+**Sustainability** is the foundation of our work. Every initiative we take is rooted in a commitment to minimizing environmental impact and promoting eco-friendly practices. We carefully design our app features and partnerships to ensure they align with sustainable goals, inspiring users to make green choices in their daily lives.
 
-Innovation drives us to keep improving our technology, so users can manage waste more easily. Finally, we believe in empowering people by giving them the knowledge and tools they need to change their waste habits and make a real difference. We want to be known as a company that supports both the planet and the people who care about it.
+**Transparency** is equally vital to our identity. We strive to be open with our users about how their data is used, how we ensure privacy and security, and how their actions translate to real-world environmental impact. We want users to feel confident and informed, knowing they can trust EcoBuddy to safeguard their information while working toward shared environmental goals.
+
+**Innovation** is what keeps us moving forward. As technology evolves, so do we, constantly updating our app to make waste management simpler, smarter, and more accessible. We are driven by a desire to stay on the cutting edge, using AI and data-driven insights to enhance user experience.
+
+Finally, **empowering our users** is central to our mission. By providing the knowledge and tools necessary to change waste habits, we believe EcoBuddy can make a tangible impact. We want to be recognized not only for supporting the planet but for genuinely helping people who care about environmental change.
 
 # B. Motivation
 
