@@ -48,7 +48,7 @@ To achieve this goal, within the first month, we’ll do a complete check of our
 
 **2) Achieve 5,000 unique user registrations within the first quarter, with a 40% retention rate, tracked through app analytics.**
 
-To measure the success of achieving 5,000 unique user registrations with a 40% retention rate in the first quarter, app analytics will track total sign-ups, aiming for 1,250 per month, and measure weekly growth. Retention will be monitored through daily and monthly active users, ensuring 40% of users remain engaged after one month. Also 80% of users will be encouraged to complete their profiles and use a key app feature within two weeks. Additionally, marketing channel performance will be analyzed to identify the most effective strategies.
+To measure the success of achieving 5,000 unique user registrations with a 40% retention rate in the first quarter, app analytics will track total sign-ups, aiming for 1,250 per month, and measure weekly growth.(An active user is someone who regularly interacts with the app in meaningful ways. For EcoBuddy, this could include logging in, searching for recycling facilities, tracking their waste, or accessing educational content on sustainability.) Retention will be monitored through daily and monthly active users, ensuring 40% of users remain engaged after one month. Also 80% of users will be encouraged to complete their profiles and use a key app feature within two weeks. Additionally, marketing channel performance will be analyzed to identify the most effective strategies.
 
 **3) Improve the accuracy and effectiveness of EcoBuddy's AI-powered image recognition to 90% within the next quarter.**
 
