@@ -24,4 +24,10 @@ delete text above later__
 [] Hotten, R. (2015, September 22). Volkswagen: The scandal explained. BBC News.
  https://www.bbc.com/news/business-34324772
 
+[] NICHOLAS CONFESSORE, GABRIEL J.X. DANCE, RICHARD HARRIS and MARK HANSEN(JAN. 27, 2018). “The Follower Factory”
+https://www.nytimes.com/interactive/2018/01/27/technology/social-media-bots.html
+[] von Ahn, L., Blum, M., Hopper, N.J., Langford, J. (2003). “CAPTCHA: Using Hard AI Problems for Security.”
+https://www.cs.cmu.edu/~mblum/research/pdf/captcha.pdf
+
+
 
