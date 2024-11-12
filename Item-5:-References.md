@@ -34,3 +34,19 @@ https://www.cs.cmu.edu/~mblum/research/pdf/captcha.pdf
 
 
 
+
+
+[13] P. Teikari, "Implementation of Encryption and Decryption Algorithms for Security", IEEE, 2020. [Online]. Available: https://ieeexplore.ieee.org/document/8947111. [Accessed: Nov. 12, 2024].
+
+[14] G. Konstantinidis, "Consent Management System Based on User Data Security", ACM, 2024. [Online]. Available: https://dl.acm.org/doi/10.1145/3640115.3640188. [Accessed: Nov. 12, 2024].
+
+[15] M. Robol, "Consent Verification Monitoring", ACM, 2024. [Online]. Available: https://dl.acm.org/doi/fullHtml/10.1145/3490754. [Accessed: Nov. 12, 2024].
+
+[16] D. D. Amigó and R. A. Montoya, "ETHICAL CONSIDERATIONS IN DATA COLLECTION AND ANALYSIS", 2024. [Online]. Available: https://www.researchgate.net/publication/378789304_ETHICAL_CONSIDERATIONS_IN_DATA_COLLECTION_AND_ANALYSIS_A_REVIEW_INVESTIGATING_ETHICAL_PRACTICES_AND_CHALLENGES_IN_MODERN_DATA_COLLECTION_AND_ANALYSIS. [Accessed: Nov. 12, 2024].
+
+[17] Y. S. Chiang, "Towards Robust and Bias-free Federated Learning", ACM, 2024. [Online]. Available: https://dl.acm.org/doi/10.1145/3578356.3592576. [Accessed: Nov. 12, 2024].
+
+[18] J. Smith, "Measuring user satisfaction", ACM, 2024. [Online]. Available: https://dl.acm.org/doi/10.5555/54675.54694. [Accessed: Nov. 12, 2024].
+
+
+
