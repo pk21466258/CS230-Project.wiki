@@ -14,6 +14,9 @@ delete text above later__
 
 
 
+
+
+
 [] Zwick, D., & Dholakia, N. (2004). Consumer privacy in the digital age: A review and analysis of the literature. Journal of Interactive Marketing, [https://www.researchgate.net/publication/382849320_Safeguarding_Consumer_Rights_in_the_Digital_Age_Challenges_and_Strategies#:~:text=This%20article%20examines%20the%20key,information%2C%20and%20unfair%20contract%20terms.]
 [] Mehrabi, N., Morstatter, F., Saxena, N., Lerman, K., & Galstyan, A. (2021). A survey on bias and fairness in machine learning. ACM Computing Surveys, 54(6), 1-35. [https://www.researchgate.net/publication/353229162_A_Survey_on_Bias_and_Fairness_in_Machine_Learning]  
 [] Delmas, M. A., & Burbano, V. C. (2011). The drivers of greenwashing. California Management Review, 53(2), 67-89. [https://www.researchgate.net/publication/228133505_The_Drivers_of_Greenwashing]   
