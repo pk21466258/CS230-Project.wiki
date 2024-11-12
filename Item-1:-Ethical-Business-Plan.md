@@ -99,14 +99,14 @@ One significant concern is the risk of algorithmic bias, where the AI may miside
 
 Some ethical concerns that could arise are users from underrepresented communities may be negatively impacted by biased data, which could jeopardize AI suggestions. Furthermore, the app's engagement strategies, like constant reminders could make users tired and keep out lower-class users who can't afford to adopt some waste reduction techniques. It might also be tough to reach an 80% satisfaction rating if the feedback is biased toward tech-savvy customers and leaves out individuals who are having problems. Lastly, if partnerships are motivated by financial rewards, there is a chance that users will be misled about how environmentally friendly their decisions are. This is known as "greenwashing."
 
-| Stakeholders      | Financial risk| Privacy Risk | Conflicting interest risk |
-| ------------------| ------------- | ------------ | ------------------------- |
-| Customers         | low           | high         | mid                       |
-| Development Team  | none          | low          | low                       |
-| Marketing Team    | mid           | low          | high                      |
-| Waste Management  | low           | low          | mid                       |
-| AI Developers     | low           | low          | low                       |
-| Local Governments | low           | none         | low                       |
+| Stakeholders      | Financial risk| Privacy Risk | Conflicting interest risk | Violation of Rights Risk   |
+| ------------------| ------------- | ------------ | ------------------------- | -------------------------- |
+| Customers         | low           | high         | mid                       | mid                        |
+| Development Team  | none          | low          | low                       | low                        |
+| Marketing Team    | mid           | low          | high                      | mid                        |
+| Waste Management  | low           | low          | mid                       | low                        |
+| AI Developers     | low           | low          | low                       | low                        |
+| Local Governments | low           | none         | low                       | none                       |
 
 **5) Ensure the highest level of data security and privacy for EcoBuddy users within the next quarter.**
 
