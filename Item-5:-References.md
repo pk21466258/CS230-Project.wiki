@@ -3,33 +3,33 @@ delete text above later__
 
 **(reminder to enumerate and re-order citations once finished)**
 
-[] Alec Tyson, Brian Kennedy, and Cary Funk. 2021. Gen Z, Millennials Stand out for Climate Change Activism, Social Media Engagement with Issue. Pew Research Center. Retrieved from https://www.pewresearch.org/science/2021/05/26/gen-z-millennials-stand-out-for-climate-change-activism-social-media-engagement-with-issue/__
+[1] Alec Tyson, Brian Kennedy, and Cary Funk. 2021. Gen Z, Millennials Stand out for Climate Change Activism, Social Media Engagement with Issue. Pew Research Center. Retrieved from https://www.pewresearch.org/science/2021/05/26/gen-z-millennials-stand-out-for-climate-change-activism-social-media-engagement-with-issue/__
 
-[] Media Culture. 2024. The Faces of Green Living: A Demographic Profile of Eco-Conscious Consumers | Media Culture. www.mediaculture.com. Retrieved from https://www.mediaculture.com/insights/the-faces-of-green-living-a-demographic-profile-of-eco-conscious-consumers__
+[2] Media Culture. 2024. The Faces of Green Living: A Demographic Profile of Eco-Conscious Consumers | Media Culture. www.mediaculture.com. Retrieved from https://www.mediaculture.com/insights/the-faces-of-green-living-a-demographic-profile-of-eco-conscious-consumers__
 
-[] 2023. Gonzalez v. Google LLC. Oyez. Retrieved from https://www.oyez.org/cases/2022/21-1333__
+[3] 2023. Gonzalez v. Google LLC. Oyez. Retrieved from https://www.oyez.org/cases/2022/21-1333__
 
-[] European Commission. 2019. Ethics Guidelines for Trustworthy AI. European Commission. Retrieved from https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai__
-
-
+[4] European Commission. 2019. Ethics Guidelines for Trustworthy AI. European Commission. Retrieved from https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai__
 
 
 
 
 
-[] Zwick, D., & Dholakia, N. (2004). Consumer privacy in the digital age: A review and analysis of the literature. Journal of Interactive Marketing, [https://www.researchgate.net/publication/382849320_Safeguarding_Consumer_Rights_in_the_Digital_Age_Challenges_and_Strategies#:~:text=This%20article%20examines%20the%20key,information%2C%20and%20unfair%20contract%20terms.]
-[] Mehrabi, N., Morstatter, F., Saxena, N., Lerman, K., & Galstyan, A. (2021). A survey on bias and fairness in machine learning. ACM Computing Surveys, 54(6), 1-35. [https://www.researchgate.net/publication/353229162_A_Survey_on_Bias_and_Fairness_in_Machine_Learning]  
-[] Delmas, M. A., & Burbano, V. C. (2011). The drivers of greenwashing. California Management Review, 53(2), 67-89. [https://www.researchgate.net/publication/228133505_The_Drivers_of_Greenwashing]   
-[] Association for Computing Machinery (ACM). (2018, June 22). ACM Code of Ethics and Professional Conduct. https://www.acm.org/code-of-ethics
 
-[] Angwin, J., Larson, J., Mattu, S., & Kirchner, L. (2016, May 23). Machine bias: There’s software used across the country to predict future criminals. And it’s biased against Blacks. ProPublica. https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing  
 
-[] Hotten, R. (2015, September 22). Volkswagen: The scandal explained. BBC News.
+[5] Zwick, D., & Dholakia, N. (2004). Consumer privacy in the digital age: A review and analysis of the literature. Journal of Interactive Marketing, [https://www.researchgate.net/publication/382849320_Safeguarding_Consumer_Rights_in_the_Digital_Age_Challenges_and_Strategies#:~:text=This%20article%20examines%20the%20key,information%2C%20and%20unfair%20contract%20terms.]
+[6] Mehrabi, N., Morstatter, F., Saxena, N., Lerman, K., & Galstyan, A. (2021). A survey on bias and fairness in machine learning. ACM Computing Surveys, 54(6), 1-35. [https://www.researchgate.net/publication/353229162_A_Survey_on_Bias_and_Fairness_in_Machine_Learning]  
+[7] Delmas, M. A., & Burbano, V. C. (2011). The drivers of greenwashing. California Management Review, 53(2), 67-89. [https://www.researchgate.net/publication/228133505_The_Drivers_of_Greenwashing]   
+[8] Association for Computing Machinery (ACM). (2018, June 22). ACM Code of Ethics and Professional Conduct. https://www.acm.org/code-of-ethics
+
+[9] Angwin, J., Larson, J., Mattu, S., & Kirchner, L. (2016, May 23). Machine bias: There’s software used across the country to predict future criminals. And it’s biased against Blacks. ProPublica. https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing  
+
+[10] Hotten, R. (2015, September 22). Volkswagen: The scandal explained. BBC News.
  https://www.bbc.com/news/business-34324772
 
-[] NICHOLAS CONFESSORE, GABRIEL J.X. DANCE, RICHARD HARRIS and MARK HANSEN(JAN. 27, 2018). “The Follower Factory”
+[11] NICHOLAS CONFESSORE, GABRIEL J.X. DANCE, RICHARD HARRIS and MARK HANSEN(JAN. 27, 2018). “The Follower Factory”
 https://www.nytimes.com/interactive/2018/01/27/technology/social-media-bots.html
-[] von Ahn, L., Blum, M., Hopper, N.J., Langford, J. (2003). “CAPTCHA: Using Hard AI Problems for Security.”
+[12] von Ahn, L., Blum, M., Hopper, N.J., Langford, J. (2003). “CAPTCHA: Using Hard AI Problems for Security.”
 https://www.cs.cmu.edu/~mblum/research/pdf/captcha.pdf
 
 
