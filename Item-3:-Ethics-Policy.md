@@ -1,6 +1,10 @@
 # A. Core Items
 
-Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
+User Privacy
+Transparency 
+Accountability
+Inclusivity and Fairness
+Environmental Responsibility
 
 # B. Board
 
