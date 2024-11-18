@@ -86,7 +86,7 @@ Stakeholder | Financial | Privacy | Conflicting Interest | Violation of Rights
 
 **3) Improve the accuracy and effectiveness of EcoBuddy's AI-powered image recognition to 90% within the next quarter.**
 
-One significant concern is the risk of algorithmic bias, where the AI may misidentify waste items, resulting in misinformation and potentially suggesting incorrect disposal practices that may possibly cause environmental harm. This highlights the need for effective training and development of our AI algorithms, and accountability measures, because of the potentially significant influence on user behavior.
+One significant concern is the risk of bias in the data used to train the AI, which could lead to the model misidentifying waste items. This may result in spreading misinformation and providing incorrect disposal recommendations, which potentially could cause environmental harm over time. The consequence of this mistake could also be user frustration and reducing trust in using the app. Since algorithms can reflect biases in the data that they are trained on, it is critical to ensure that the training data is diverse, accurate, and representative of real-world situations. There may be privacy concerns regarding tracking users’ waste management data and location for some of the other app’s functions. This highlights the need for rigorous AI training, development, and accountability measures to lessen these risks and address the significant influence the AI could have on user behavior.
 
 | Stakeholder                 | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of Rights Risk |
 | --------------------------- | -------------- | ------------ | ------------------------- | ------------------------ |
