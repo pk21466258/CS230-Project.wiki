@@ -6,7 +6,7 @@ The primary goals of the EcoBuddy are to provide users with a reliable tool for 
 
 **Idea Origination:** Our idea came from wanting to help incorporate technology with a serious global issue to help reverse or lessen the negative  impacts on the environment.
 
-**Purpose/Values/Mission:** Our purpose is to to leverage AI technology to help provide solutions to simplify waste management, reduce the amount of waste sent to landfills, and promote recycling. We value environmental responsibility, community benefits, technological innovation and data privacy. Our mission is to enable people to take action towards a more sustainable future through the use of our AI-powered app.     
+**Purpose/Values/Mission:** Our purpose is to leverage AI technology to help provide solutions to simplify waste management, reduce the amount of waste sent to landfills, and promote recycling. We value environmental responsibility, community benefits, technological innovation and data privacy. Because we value Our mission is to enable people to take action towards a more sustainable future through the use of our AI-powered app.     
 
 **Key Questions:** How can we motivate the user to adopt sustainable waste management habits? How can we partner with other organizations to create a positive impact? What ethical considerations should we address regarding data privacy and algorithmic bias? How can we ensure that our AI-powered image recognition technology is accurate and reliable?
 
