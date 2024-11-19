@@ -46,6 +46,7 @@ To achieve this goal, within the first month, we’ll do a complete check of our
 
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
+To effectively partner with at least five local governments or waste management agencies within the first year, a strategic approach is essential. Initially, we will conduct comprehensive research to identify potential partners based on their existing waste management practices and alignment with our sustainability goals. This aligns with  assertion that local governments play a key role in transitioning towards low-waste cities by adopting innovative waste reduction strategies. By leveraging this understanding, we can approach each potential partner with tailored proposals that showcase mutual benefits and address specific local challenges. Furthermore, we will initiate direct communications through networking events and workshops to establish rapport and explore collaborative opportunities with these entities
 
 **2) Achieve 5,000 unique user registrations within the first quarter, with a 40% retention rate, tracked through app analytics.**
 
