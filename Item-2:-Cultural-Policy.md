@@ -12,7 +12,7 @@ Finally, **empowering our users** is central to our mission. By providing the kn
 
 # B. Motivation
 
-At EcoBuddy, we love using technology to make a real difference in the world. We’re excited about helping people reduce waste and live more sustainably, and we are passionate in utilizing modern technologies like AI to approach environmental issues.. We enjoy working together as a team and with our users to develop creative ideas to contribute to a healthier planet. Our culture is all about making a positive impact while creating a supportive, open environment where everyone can contribute.
+At EcoBuddy, we love using technology to make a real difference in the world. We’re excited about helping people reduce waste and live more sustainably, and we are passionate in utilizing modern technologies like AI to approach environmental issues. We enjoy working together as a team and with our users to develop creative ideas to contribute to a healthier planet. Our culture is all about making a positive impact while creating a supportive, open environment where everyone can contribute.
 
 What we fear is losing our focus on what matters most—helping the environment. We’re also afraid of falling behind in technology or losing the trust of our users, especially when it comes to their privacy and data security. 
 
