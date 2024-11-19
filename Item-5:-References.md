@@ -48,7 +48,7 @@ https://www.cs.cmu.edu/~mblum/research/pdf/captcha.pdf
 
 [18] J. Smith, "Measuring user satisfaction", ACM, 2024. [Online]. Available: https://dl.acm.org/doi/10.5555/54675.54694. [Accessed: Nov. 12, 2024].
 
-[19] Georgia Collins, "Top 100 Women 2024: Kate Brandt, Google- No.2",2024, https://www.bsr.org/en/people/kate-e-brandt.
+[19] Kate Birch, "Kate Brandt: Leading Google to Net-Zero Emissions by 2030",2024, https://sustainabilitymag.com/articles/lifetime-of-achievement-kate-brandt
 
 [20] Dylan Walsh, "Timnit Gebru: Ethical AI Requires Institutional and Structural Change",2022, https://hai.stanford.edu/news/timnit-gebru-ethical-ai-requires-institutional-and-structural-change
 
