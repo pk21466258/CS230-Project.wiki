@@ -19,7 +19,7 @@ The primary goals of the EcoBuddy are to provide users with a reliable tool for 
 5) Ensure the highest level of data security and privacy for EcoBuddy users within the next quarter.
 
 
-## OKR 1: **Partner with at least 5 local governments or waste management agencies within the first year.**
+## OKR 1: Partner with at least 5 local governments or waste management agencies within the first year
 ### C.1: OKRs 
 
 Establishing partnerships with at least five local governments or waste management agencies within the first year is important for effective waste management. To achieve this, a strategic approach that incorporates  participation is essential. According to the local governments, involvement is crucial in fostering sustainable waste management practices. By engaging local governments and relevant agencies through workshops and informational sessions, we can identify mutual goals and establish a foundation for collaboration.
@@ -44,7 +44,7 @@ Establishing partnerships with local governments and waste management agencies w
 Establishing ethical safeguards for partnerships with local governments or waste management agencies is crucial for ensuring sustainable waste management practices. In the first year of such partnerships, it is essential to prioritize transparency and stakeholder engagement. This involves actively involving community members in decision-making processes that will be. made, which fosters trust and accountability . By creating forums for dialogue, we can better understand local needs and concerns regarding waste management.
 
 
-## OKR 2: ** Achieve 5,000 sign-ups for the EcoBuddy app in the first quarter**
+## OKR 2: Achieve 5,000 sign-ups for the EcoBuddy app in the first quarter
 ### C.1: OKRs 
 
 The objective for EcoBuddy in the first quarter is to achieve 5,000 sign-ups for the app. To meet this goal, the team will focus on achieving 1,250 sign-ups by the end of the first month, ensuring steady progress. They will also aim for a sign-up conversion rate of at least 10% from marketing efforts such as social media campaigns, email outreach, and partnerships with eco-friendly businesses. Additionally, user retention will be a key metric, with a goal of retaining at least 40% of users after their first month. To boost visibility, EcoBuddy plans to establish at least three strategic partnerships with local environmental organizations and eco-friendly businesses. Finally, to promote active participation, 80% of registered users will be encouraged to complete their profiles and engage with at least one app feature, such as waste tracking or the recycling facility locator, within two weeks of signing up.
@@ -69,7 +69,7 @@ One potential ethical impact of achieving 5,000 sign-ups for the EcoBuddy app in
 
 To prevent the unethical use of bots to inflate sign-up numbers, EcoBuddy can implement the following safeguards. CAPTCHA Systems, Implement CAPTCHA verification during the sign-up process to distinguish between human users and automated bots. CAPTCHA challenges are effective at preventing bots from registering fake accounts. Then, Behavioral Analysis, Use machine learning algorithms to monitor sign-up behaviors, such as unusual patterns like multiple registrations from the same IP address or a high volume of sign-ups in a short time. Any suspicious activity can trigger an alert for further investigation.
 
-## OKR 3: **Improve the accuracy and effectiveness of EcoBuddy's AI-powered image recognition to 90% within the next quarter.**
+## OKR 3: Improve the accuracy and effectiveness of EcoBuddy's AI-powered image recognition to 90% within the next quarter
 ### C.1: OKRs 
 
 To achieve the OKR of improving EcoBuddy's AI waste image recognition accuracy to 90% within the first quarter, the key milestones include collecting 100,000 diverse waste images by Month 1, training the AI model to reach 85% accuracy through internal testing by Month 2, then launching beta testing with 500 users by mid-Month 3, providing feedback. By the end of Month 3 of the quarter, we aim to achieve 90% accuracy of waste recognition, verified by environmental experts to align with established guidelines. 
@@ -93,7 +93,7 @@ One significant concern is the risk of bias in the data used to train the AI, wh
 
 One way to address the ethical impacts of EcoBuddy’s OKR to achieve 90% accuracy in AI-powered image recognition is by involving sustainability and environmental experts to advise on waste categorization and help ensure that the training data fairly represents all waste types appropriately. Transparency measures regarding EcoBuddy’s data collection and processing will also be implemented, focusing on educating users about how their images are used, how they are stored, and the potential for inaccuracies in waste identification. These measures would include disclaimers that are shown to users using clear visuals and text during the image upload and waste identification process. The effectiveness of these ethical safeguards can be measured through user surveys that inquire about the users’ feelings and understanding of their data use and transparency of the app’s algorithms. Metrics regarding the percentage of users who report feeling comfortable and informed about the app would effectively measure the success of maintaining transparency and ethical responsibility as a company.
 
-## OKR 4: **Reduce the average amount of waste generated by users by 15% within 6 months**
+## OKR 4: Reduce the average amount of waste generated by users by 15% within 6 months
 ### C.1: OKRs 
 
 A key milestone for EcoBuddy's goal of reducing the average amount of waste generated by users by 15% within six months is to perfect and launch the waste tracking feature within the app.​ This feature will allow users to track their waste habits by taking pictures of items and receiving personalized, AI-powered recommendations for recycling, composting, or disposal [6]. Users will also receive tips to help reduce the amount of waste they generate, along with a visual metrics indicator to see your progress [5]. The development process includes several checkpoints: In Month 1, AI developers will create the initial waste tracking feature, train the AI for accurate waste recognition, and build a basic user-friendly interface [6]. By Month 2, a beta version will be released to a small group of users for feedback on functionality and compliance with local waste management guidelines [6]. By Month 3, we hope to have reduced waste by 5% from beta users while also refining the AI and increasing the user experience [8]. In Month 4, the full version will be released, with local trash management organizations promoting the app through community marketing [9]. By Months 5-6, we will be monitoring user progress and collaborating with environmental organizations to evaluate the data and ensure sustainability outcomes, with a goal reduction of 15% throughout the user base [6]. The success of this milestone is dependent on collaboration among key parties, including users, AI developers, the marketing team, local waste management agencies, and environmental organizations [5].
@@ -119,7 +119,7 @@ Some ethical concerns that could arise are users from underrepresented communiti
 
 ​Initially, EcoBuddy can establish minimal data requirements, gathering a minimum of 1,000 samples from every age and income range to guarantee impartial and accurate AI suggestions [6].​ Second, EcoBuddy should target at least 30% of respondents from low-income or less tech-savvy people in its surveys to guarantee equitable representation [5]. Third, equal representation of different demographics would be ensured by employing a grouped approach for surveys, which would gain insights [8]. Lastly, EcoBuddy should create rigorous partnership requirements requiring partners to fulfill sustainability standards [7].
 
-## OKR 5: **Ensure the highest level of data security and privacy for EcoBuddy users within the next quarter.**
+## OKR 5: Ensure the highest level of data security and privacy for EcoBuddy users within the next quarter
 ### C.1: OKRs 
 
 To achieve this goal, within the first month, we’ll do a complete check of our app and cloud systems to find and fix any security issues. Second, by the middle of the quarter, we’ll add strong encryption so that all user data, like photos and personal information, is protected when it's stored or shared.[13] By the end of the quarter, we’ll create a privacy section in the app where users can manage their data, control what’s shared, and see how their information is being used. We’ll also release a report to show users how we’re protecting their privacy. These steps will help us build trust with our users and keep their data safe.
