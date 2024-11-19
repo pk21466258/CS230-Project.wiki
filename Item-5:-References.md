@@ -53,3 +53,9 @@ https://www.cs.cmu.edu/~mblum/research/pdf/captcha.pdf
 [20] Dylan Walsh, "Timnit Gebru: Ethical AI Requires Institutional and Structural Change",2022, https://hai.stanford.edu/news/timnit-gebru-ethical-ai-requires-institutional-and-structural-change
 
 [21] Microsoft Stories, "Meet Lucas Joppa, the man on a mission to save the planet by democratizing AI", 2018, https://news.microsoft.com/en-in/features/lucas-joppa-interview-microsoft-ai-for-earth/
+
+[22] https://www.epa.gov/environmentaljustice/environmental-justice-timeline[](https://www.epa.gov/environmentaljustice/environmental-justice-timeline%5B
+ 
+[23] https://www.epa.gov/aboutepa/our-mission-and-what-we-do)[](https://www.epa.gov/aboutepa/our-mission-and-what-we-do)%5B
+
+[24]https://www.cdtfa.ca.gov/lawguides/vol4/iwmfl/iwmfl-prc-ch2-all.html)
