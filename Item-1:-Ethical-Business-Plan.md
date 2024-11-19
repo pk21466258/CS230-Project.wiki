@@ -25,7 +25,7 @@ The primary goals of the EcoBuddy are to provide users with a reliable tool for 
 
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
-Establishing partnerships with at least five local governments or waste management agencies within the first year is important for effective waste management. To achieve this, a strategic approach that incorporates  participation is essential. According to the locak governments , involvement is crucial in fostering sustainable waste management practices. By engaging local governments and relevant agencies through workshops and informational sessions, we can identify mutual goals and establish a foundation for collaboration.
+Establishing partnerships with at least five local governments or waste management agencies within the first year is important for effective waste management. To achieve this, a strategic approach that incorporates  participation is essential. According to the local governments , involvement is crucial in fostering sustainable waste management practices. By engaging local governments and relevant agencies through workshops and informational sessions, we can identify mutual goals and establish a foundation for collaboration.
 
 **2) Achieve 5,000 sign-ups for the EcoBuddy app in the first quarter**
 
