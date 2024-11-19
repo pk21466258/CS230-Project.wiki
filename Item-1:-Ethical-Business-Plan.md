@@ -25,7 +25,7 @@ The primary goals of the EcoBuddy are to provide users with a reliable tool for 
 
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
-Establishing partnerships with at least five local governments or waste management agencies within the first year is important for effective waste management. To achieve this, a strategic approach that incorporates  participation is essential. According to the local governments , involvement is crucial in fostering sustainable waste management practices. By engaging local governments and relevant agencies through workshops and informational sessions, we can identify mutual goals and establish a foundation for collaboration.
+Establishing partnerships with at least five local governments or waste management agencies within the first year is important for effective waste management. To achieve this, a strategic approach that incorporates  participation is essential. According to the local governments, involvement is crucial in fostering sustainable waste management practices. By engaging local governments and relevant agencies through workshops and informational sessions, we can identify mutual goals and establish a foundation for collaboration.
 
 **2) Achieve 5,000 sign-ups for the EcoBuddy app in the first quarter**
 
@@ -46,6 +46,7 @@ To achieve this goal, within the first month, we’ll do a complete check of our
 
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
+
 To effectively partner with at least five local governments or waste management agencies within the first year, a strategic approach is essential. Initially, we will conduct comprehensive research to identify potential partners based on their existing waste management practices and alignment with our sustainability goals. This aligns with  assertion that local governments play a key role in transitioning towards low-waste cities by adopting innovative waste reduction strategies. By leveraging this understanding, we can approach each potential partner with tailored proposals that showcase mutual benefits and address specific local challenges. Furthermore, we will initiate direct communications through networking events and workshops to establish rapport and explore collaborative opportunities with these entities
 
 **2) Achieve 5,000 unique user registrations within the first quarter, with a 40% retention rate, tracked through app analytics.**
@@ -70,6 +71,7 @@ First, a check of the system security shall be done within the first month. The 
 
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
+
 Establishing partnerships with local governments and waste management agencies within the first year presents significant ethical implications. A primary concern is ensuring fair competition in procurement processes, as unethical practices may undermine the integrity of these partnerships . The potential for favoritism or corruption can arise if transparency is not prioritized, necessitating stringent measures to uphold ethical standards in all dealings. Moreover, ensuring that these partnerships adhere to human rights and labor conditions within their operations is crucial, as neglecting these aspects can lead to exploitative practices and damage the organization's reputation. Additionally, these partnerships must be carefully evaluated to ensure they do not inadvertently contribute to environmental shame.
 
 | Stakeholder                 | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of Rights Risk |
