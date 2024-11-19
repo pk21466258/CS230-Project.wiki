@@ -136,7 +136,9 @@ Many ethical issues can arise when it comes to data security.[16] If our securit
 
 
 **1) Partner with at least 5 local governments or waste management agencies within the first year.**
+
 Establishing ethical safeguards for partnerships with local governments or waste management agencies is crucial for ensuring sustainable waste management practices. In the first year of such partnerships, it is essential to prioritize transparency and stakeholder engagement. This involves actively involving community members in decision-making processes that will be. made, which fosters trust and accountability . By creating forums for dialogue, we can better understand local needs and concerns regarding waste management.
+
 
 **2) Achieve 5,000 sign-ups for the EcoBuddy app in the first quarter.**
 
